@@ -1,0 +1,137 @@
+* {
+  margin: 1;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+h1 {
+  text-align: center;
+  margin: 1rem 0;
+  font-weight: 700;
+  font-size: 5rem;
+  padding: 5rem;
+}
+
+
+main {
+  display: grid;
+  gap: 5rem;
+  margin: 2rem;
+}
+
+h2 {
+  padding: 3rem;
+  font-size: 3rem;
+}
+
+h3 {
+  padding: 1rem;
+  font-size: 2rem;
+}
+section {
+  padding: 0 1rem;
+}
+
+.lineup {
+  list-style: none;
+  display: grid;
+  gap: 1ch;
+  padding: 0.5rem;
+  /* border: solid 2px black; */
+}
+
+.selected {
+  border: 3px solid #eee;
+  padding: 0.5rem;
+  border-radius: 15px;
+  display: block;
+  color: unset;
+  text-decoration: none;
+}
+.selected {
+  text-decoration: none;
+  color: unset;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  
+}
+.selected a {
+  text-decoration: unset;
+  color: unset;
+  font-size: 1.5rem;
+}
+/* .lineup {
+  border: black solid 3px;
+} */
+label {
+  font-size: 1.5rem;
+}
+input {
+  padding: 15px;
+  border-radius: 10px;
+}
+#dropdown {
+  padding: 15px;
+  border-radius: 10px;
+  border: solid black 2px;
+  
+}
+button {
+  font-size: 2rem;
+  padding: .5rem;
+  border-radius: 15px;
+}
+
+
+.player {
+  display: grid;
+  gap: 1ch;
+}
+
+
+img {
+  max-width: 100%;
+  max-height: 20vh;
+  object-fit: contain;
+
+  border-radius: 15px;
+}
+
+@media (width > 600px) {
+  main {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+form {
+  display: grid;
+  gap: 1ch;
+  padding: 1rem;
+}
+label {
+  display:grid
+}
+
+#player-name {
+  font-weight: normal;
+}
+
+figure {
+  width: 300px;
+  height: 450px;
+  aspect-ratio: 3 / 4;   /* portrait shape */
+  overflow: hidden;
+}
+
+figure img {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+
